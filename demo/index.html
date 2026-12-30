@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MURAT DEMONSTR — мини-демо</title>
+<style>
+:root{--lime:#c7ff00;--pink:#ff3cac;--cyan:#35e7ff}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#09090d;color:#f5f5f5;font-family:Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#fff 0.6px,transparent .7px);background-size:5px 5px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 6vw;border-bottom:1px solid #ffffff22;letter-spacing:3px;font-size:12px}
+.pill{border:1px solid var(--lime);color:var(--lime);padding:8px 12px;border-radius:30px;box-shadow:0 0 18px #c7ff0044}
+main{min-height:82vh;display:grid;place-items:center;padding:50px 20px;text-align:center;position:relative}
+.kicker{color:var(--lime);letter-spacing:8px;font-size:12px;margin-bottom:18px}
+h1{font-size:clamp(64px,14vw,170px);line-height:.78;margin:0;font-weight:1000;letter-spacing:-.09em;text-transform:uppercase;transform:rotate(-4deg);text-shadow:5px 5px 0 var(--pink),-4px -4px 0 var(--cyan);animation:float 3s ease-in-out infinite}
+h1 span{display:block;color:var(--lime);font-size:.56em;letter-spacing:-.04em;margin-top:22px;text-shadow:3px 3px 0 var(--pink),-2px -2px 0 var(--cyan)}
+.sub{margin:36px auto 0;color:#aaa;letter-spacing:3px;font-size:12px}
+.spray{position:absolute;width:220px;height:220px;border-radius:50%;filter:blur(1px);opacity:.75;z-index:-1;background:radial-gradient(circle,var(--pink) 0 2px,transparent 3px),radial-gradient(circle at 70% 25%,var(--lime) 0 3px,transparent 4px),radial-gradient(circle at 20% 70%,var(--cyan) 0 2px,transparent 3px);background-size:29px 31px,41px 37px,23px 27px;animation:spin 18s linear infinite}
+.s1{top:14%;left:5%}.s2{bottom:10%;right:4%;animation-direction:reverse}
+.tags{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.tags b{border:1px solid #ffffff33;padding:10px 14px;font-size:11px;letter-spacing:2px;color:#ddd}
+footer{text-align:center;padding:22px;color:#666;font-size:10px;letter-spacing:3px;border-top:1px solid #ffffff18}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(-1deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<header><strong>M/D — CREATIVE LAB</strong><span class="pill">DEMO ONLINE</span></header>
+<main>
+<div class="spray s1"></div><div class="spray s2"></div>
+<section>
+<div class="kicker">НАСТРОЙ СВОЮ ВОЛНУ</div>
+<h1>MURAT<span>DEMONSTR</span></h1>
+<p class="sub">GRAFFITI · MOTION · STREET ART</p>
+<div class="tags"><b>МУРАТ</b><b>DEMONSTR</b><b>OWN YOUR WAVE</b></div>
+</section>
+</main>
+<footer>ТЕСТОВАЯ СТРАНИЦА · СОЗДАНО ЧЕРЕЗ GITHUB</footer>
+</body>
+</html>
